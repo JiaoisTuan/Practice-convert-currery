@@ -1,0 +1,10 @@
+body{
+    box-sizing: border-box;
+    background-color: blanchedalmond;
+    text-align: center;
+}
+label{
+    color: #000;
+    font-family: Serif;
+    text-align: center;
+}
